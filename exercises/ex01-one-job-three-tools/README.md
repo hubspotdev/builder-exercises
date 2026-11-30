@@ -289,6 +289,11 @@ The public APIs are the foundation layer that MCP and Agent CLI are built on. St
 - **Full version:** Delete the `builder-exercises` folder if you don't plan to reuse the scripts.
 - **Full version:** If you created the service key only for this exercise, delete it or rotate it.
 
+## Resources
+
+- **Video:** [HubSpot is Going Headless YouTube Series](https://www.youtube.com/playlist?list=PLDZGwTlQw5-Q) — a video series on building headless with HubSpot
+- **Blog:** [HubSpot's CRM is going headless](https://hsdev.fyi/4zH2veA) — background on the headless CRM direction and what it means for builders
+
 ## Keep going
 
 - **MCP:** drop the EX01 filter and save the step 2 prompt as [Claude Project](https://academy.claude.com/courses/claude-101/introduction-to-projects) instructions to make it a weekly pipeline review.
