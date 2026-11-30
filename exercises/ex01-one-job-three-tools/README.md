@@ -4,6 +4,11 @@
 
 Line up follow-ups on deals that have gone quiet, so they're waiting for your reps every morning. You'll have your agent do the job two ways, look at the API calls underneath, then put it on a schedule: find open deals with no activity in the last 14 days, and create a follow-up task on each for the deal owner. Same job, same account, same result. What changes is how much you write, how much you control, and how often it can run without you.
 
+## Resources
+
+- **Video:** [HubSpot is Going Headless YouTube Series](https://www.youtube.com/playlist?list=PLDZGwTlQw5-Q) — a video series on building headless with HubSpot
+- **Blog:** [HubSpot's CRM is going headless](https://hsdev.fyi/4zH2veA) — background on the headless CRM direction and what it means for builders
+
 ## Pick your path. Choose one before you start:
 
 | | Prompts only (no code) | Full version |
@@ -288,11 +293,6 @@ The public APIs are the foundation layer that MCP and Agent CLI are built on. St
 - **Prompts only:** In HubSpot, search your deals and tasks for EX01, select them, and delete them.
 - **Full version:** Delete the `builder-exercises` folder if you don't plan to reuse the scripts.
 - **Full version:** If you created the service key only for this exercise, delete it or rotate it.
-
-## Resources
-
-- **Video:** [HubSpot is Going Headless YouTube Series](https://www.youtube.com/playlist?list=PLDZGwTlQw5-Q) — a video series on building headless with HubSpot
-- **Blog:** [HubSpot's CRM is going headless](https://hsdev.fyi/4zH2veA) — background on the headless CRM direction and what it means for builders
 
 ## Keep going
 
